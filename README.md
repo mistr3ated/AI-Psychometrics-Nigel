@@ -1,12 +1,13 @@
 
 <img width="115" height="180" alt="MesureCo--email" src="https://github.com/user-attachments/assets/93576aed-66b1-4e62-acfd-c03e72a7e0fb" />
 
-I am a psychologist interested in how artificial intelligence can help improve psychometric assessment. This repository contains code from an evolving book about my experiences with AI for psychological measurement, available for free at https://psychometrics.ai. I have used AI assistance to better understand deep learning models that I explain how to use in psychological measurement contexts. 
+I am a psychologist interested in how artificial intelligence can help improve psychometric assessment. This repository contains code from a book about my experiences with AI for psychological measurement, available for free at https://psychometrics.ai. My aim is to better understand deep learning models and show how to use them in psychological measurement contexts. 
 
 So far, the repo includes:
 - New methods inc. **Semantic Item Alignment**, **Pseudo-Factor-Analysis** and **LLM Convex Hulls**,
 - A **decoupled reconstruction of a MiniLM encoder** with high precision decimal matching,
 - A **decoupled reconstruction of the GPT-2 small decoder** with high precision decimal matching,
+- Manually calculated examples of a **forward pass**, **backpropagation**, and **optimization**, checked against Autograd in Float64 precision 
 - The code for **Seedling**, an LLM coded from the ground up for education purposes.
 - **RAG item generation** using IPIP database for context injection (includes Re-ranking).
 - **Explainable AI (XAI)** permutation test example (see psychometrics.ai for XAI limitations with decoders)
