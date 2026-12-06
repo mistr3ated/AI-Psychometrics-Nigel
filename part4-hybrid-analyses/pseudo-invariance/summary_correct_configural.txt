@@ -1,0 +1,157 @@
+lavaan 0.6-19 ended normally after 23 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        48
+
+  Number of observations per group:                   
+    en                                               8
+    es                                               8
+
+Model Test User Model:
+                                                      
+  Test statistic                                 5.077
+  Degrees of freedom                                40
+  P-value (Chi-square)                           1.000
+  Test statistic for each group:
+    en                                           1.997
+    es                                           3.080
+
+Model Test Baseline Model:
+
+  Test statistic                                72.838
+  Degrees of freedom                                56
+  P-value                                        0.065
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    1.000
+  Tucker-Lewis Index (TLI)                       3.904
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)               -139.198
+  Loglikelihood unrestricted model (H1)       -136.659
+                                                      
+  Akaike (AIC)                                 374.396
+  Bayesian (BIC)                               411.480
+  Sample-size adjusted Bayesian (SABIC)        264.587
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.000
+  90 Percent confidence interval - lower         0.000
+  90 Percent confidence interval - upper         0.000
+  P-value H_0: RMSEA <= 0.050                    1.000
+  P-value H_0: RMSEA >= 0.080                    0.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.086
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+
+Group 1 [en]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  F =~                                                                  
+    SCUP104           1.000                               1.000    0.961
+    SCCD71            0.808       NA                      0.808    0.812
+    SCUB69            0.770       NA                      0.770    0.777
+    SCEC34            0.801       NA                      0.801    0.806
+    SCDS108           0.331       NA                      0.331    0.350
+    SCUP32            0.864       NA                      0.864    0.860
+    SCEC106           0.770       NA                      0.770    0.777
+    SCDS72            0.136       NA                      0.136    0.145
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    F                 0.000                               0.000    0.000
+   .SCUP104           2.144       NA                      2.144    2.060
+   .SCCD71            1.812       NA                      1.812    1.820
+   .SCUB69            1.461       NA                      1.461    1.475
+   .SCEC34            1.618       NA                      1.618    1.627
+   .SCDS108           0.469       NA                      0.469    0.496
+   .SCUP32            2.323       NA                      2.323    2.313
+   .SCEC106           1.962       NA                      1.962    1.981
+   .SCDS72            0.355       NA                      0.355    0.379
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    F                 1.000                               1.000    1.000
+   .SCUP104           0.083       NA                      0.083    0.077
+   .SCCD71            0.338       NA                      0.338    0.341
+   .SCUB69            0.388       NA                      0.388    0.396
+   .SCEC34            0.348       NA                      0.348    0.351
+   .SCDS108           0.785       NA                      0.785    0.878
+   .SCUP32            0.262       NA                      0.262    0.260
+   .SCEC106           0.388       NA                      0.388    0.396
+   .SCDS72            0.860       NA                      0.860    0.979
+
+R-Square:
+                   Estimate
+    SCUP104           0.923
+    SCCD71            0.659
+    SCUB69            0.604
+    SCEC34            0.649
+    SCDS108           0.122
+    SCUP32            0.740
+    SCEC106           0.604
+    SCDS72            0.021
+
+
+Group 2 [es]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+  F =~                                                                  
+    SCUP104           1.000                               0.919    0.983
+    SCCD71            0.835       NA                      0.767    0.820
+    SCUB69            0.683       NA                      0.628    0.671
+    SCEC34            0.775       NA                      0.712    0.762
+    SCDS108           0.364       NA                      0.335    0.358
+    SCUP32            0.879       NA                      0.808    0.864
+    SCEC106           0.542       NA                      0.498    0.533
+    SCDS72            0.220       NA                      0.202    0.216
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    F                 0.000       NA                      0.000    0.000
+   .SCUP104           1.758       NA                      1.758    1.879
+   .SCCD71            1.596       NA                      1.596    1.706
+   .SCUB69            0.932       NA                      0.932    0.996
+   .SCEC34            1.514       NA                      1.514    1.618
+   .SCDS108           0.578       NA                      0.578    0.618
+   .SCUP32            1.968       NA                      1.968    2.104
+   .SCEC106           1.685       NA                      1.685    1.802
+   .SCDS72            0.430       NA                      0.430    0.460
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)   Std.lv  Std.all
+    F                 0.845       NA                      1.000    1.000
+   .SCUP104           0.030       NA                      0.030    0.034
+   .SCCD71            0.286       NA                      0.286    0.327
+   .SCUB69            0.481       NA                      0.481    0.550
+   .SCEC34            0.368       NA                      0.368    0.420
+   .SCDS108           0.763       NA                      0.763    0.872
+   .SCUP32            0.222       NA                      0.222    0.254
+   .SCEC106           0.627       NA                      0.627    0.716
+   .SCDS72            0.834       NA                      0.834    0.953
+
+R-Square:
+                   Estimate
+    SCUP104           0.966
+    SCCD71            0.673
+    SCUB69            0.450
+    SCEC34            0.580
+    SCDS108           0.128
+    SCUP32            0.746
+    SCEC106           0.284
+    SCDS72            0.047
+
