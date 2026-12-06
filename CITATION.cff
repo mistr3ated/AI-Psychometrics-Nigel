@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book."
+title: "Psychometrics.ai: Transforming Behavioral Science with Machine Learning"
+type: software
+authors:
+  - family-names: Guenole
+    given-names: Nigel
+url: "https://psychometrics.ai"
+repository-code: "https://github.com/mistr3ated/AI-Psychometrics-Nigel"
+license: MIT
+preferred-citation:
+  type: book
+  title: "Psychometrics.ai: Transforming Behavioral Science with Machine Learning"
+  authors:
+    - family-names: Guenole
+      given-names: Nigel
+  year: 2025
+  url: "https://psychometrics.ai"
