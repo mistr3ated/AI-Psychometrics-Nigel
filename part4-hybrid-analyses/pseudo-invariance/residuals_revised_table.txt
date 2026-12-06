@@ -1,0 +1,61 @@
+TRANSLATION RUN: RESIDUAL TABLES
+
+met.ld = diagonal covariance residual at metric invariance
+sca.in = mean/intercept residual at scalar invariance
+
+CORRECT - faithful Spanish items
+
+item      met.ld.EN  met.ld.ES  sca.in.EN  sca.in.ES
+SCUP104     -0.210     -0.007     -0.009      0.006
+SCCD71      -0.157      0.022     -0.084      0.070
+SCUB69      -0.056     -0.055      0.103     -0.130
+SCEC34      -0.136      0.009      0.053     -0.048
+SCDS108     -0.159      0.085     -0.197      0.152
+SCUP32      -0.170      0.018      0.077     -0.063
+SCEC106     -0.042     -0.075     -0.100      0.130
+SCDS72      -0.048      0.034     -0.119      0.111
+
+Latent mean difference (ES - EN, standardised): -0.630
+
+
+LOADING CORRUPTION - SCUP32 replaced with wrong-construct Spanish item
+
+item      met.ld.EN  met.ld.ES  sca.in.EN  sca.in.ES
+SCUP104     -0.207      0.012     -0.019      0.011
+SCCD71      -0.165      0.040     -0.087      0.076
+SCUB69      -0.071     -0.028      0.098     -0.119
+SCEC34      -0.166      0.041      0.046     -0.041
+SCDS108     -0.171      0.095     -0.198      0.154
+SCUP32       0.036     -0.374      0.126     -1.568  <--
+SCEC106     -0.051     -0.052     -0.102      0.136
+SCDS72      -0.046      0.034     -0.116      0.109
+
+Latent mean difference (ES - EN, standardised): -0.649
+
+
+
+
+item      met.ld.EN  met.ld.ES  sca.in.EN  sca.in.ES
+SCUP104     -0.209     -0.004     -0.030      0.027
+SCCD71      -0.176      0.035     -0.109      0.086
+SCUB69      -0.064     -0.043      0.086     -0.107
+SCEC34      -0.024     -0.119      0.266     -0.648  <--
+SCDS108     -0.163      0.088     -0.205      0.159
+SCUP32      -0.185      0.030      0.052     -0.041
+SCEC106     -0.048     -0.063     -0.114      0.147
+SCDS72      -0.053      0.038     -0.125      0.116
+
+
+
+
+Result check:
+
+  The story still holds with revised self-report Spanish wording.
+
+  Loading corruption:
+    SCUP32 remains the standout metric/loading violation:
+    met.ld.ES = -0.374, sca.in.ES = -1.568
+
+  Intercept corruption:
+    SCEC34 remains the standout scalar/intercept violation:
+    met.ld.ES = -0.119, sca.in.ES = -0.648
