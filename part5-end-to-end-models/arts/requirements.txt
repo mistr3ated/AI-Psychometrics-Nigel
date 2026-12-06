@@ -1,0 +1,9 @@
+pandas
+numpy
+torch
+transformers
+sentencepiece
+accelerate
+datasets
+scikit-learn
+matplotlib

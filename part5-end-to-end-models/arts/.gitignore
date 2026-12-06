@@ -1,0 +1,16 @@
+# Raw data not redistributed
+training_set_rel3.tsv
+Prompt-*.csv
+unified_trait_table.csv
+NEXT DO THIS.pdf
+
+# Label-level/large generated artifacts
+fold_*_test_pairs.csv
+fold_*_ckpt_best/
+*_ckpt_best/
+*.safetensors
+
+# Local/system clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
